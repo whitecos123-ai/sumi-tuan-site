@@ -1,35 +1,37 @@
-site_name: "須彌團拍"
-title: "5/15 須彌團"
-description: "5/15 須彌團的一日活動資訊：當天行程、成員名單與行前注意事項，一次看完。"
-keywords: "5/15 須彌團 行程 成員名單 注意事項"
-logo: "/images/uploads/logo-800.png"
-logo_small: "/images/uploads/logo-100.png"
-logo_alt: "5/15 須彌團 金色樹紋標誌"
+site_name: 須彌團拍
+title: 5/15 須彌團
+description: |-
+  5/15 須彌團的一日活動資訊：當天行程、成員名單與行前注意事項，一次看完。
+  1.0
+keywords: 5/15 須彌團 行程 成員名單 注意事項
+logo: /images/uploads/logo-800.png
+logo_small: /images/uploads/logo-100.png
+logo_alt: 5/15 須彌團 金色樹紋標誌
 nav:
-  - label: "首頁"
-    link: "/"
-  - label: "行程"
-    link: "/itinerary.html"
-  - label: "構圖"
-    link: "/composition.html"
-  - label: "成員名單"
-    link: "/members.html"
-  - label: "注意事項"
-    link: "/notes.html"
-  - label: "後台"
-    link: "/admin/"
-footer_title: "2027 PF46須彌團"
-footer_description: "集合時間、當日行程、同行夥伴與行前提醒都整理在這裡，出發前看過一次就能安心上路。"
-footer_nav_title: "網站頁面"
+  - label: 首頁
+    link: /
+  - label: 行程
+    link: /itinerary.html
+  - label: 構圖
+    link: /composition.html
+  - label: 成員名單
+    link: /members.html
+  - label: 注意事項
+    link: /notes.html
+  - label: 後台
+    link: /admin/
+footer_title: 2027 PF46須彌團
+footer_description: 集合時間、當日行程、同行夥伴與行前提醒都整理在這裡，出發前看過一次就能安心上路。
+footer_nav_title: 網站頁面
 footer_nav:
-  - label: "首頁"
-    link: "/"
-  - label: "第一天行程"
-    link: "/itinerary.html"
-  - label: "構圖"
-    link: "/composition.html"
-  - label: "成員名單"
-    link: "/members.html"
-  - label: "注意事項"
-    link: "/notes.html"
-copyright: "© 2027 PF46 5月15日 須彌團 · 保留所有權利"
+  - label: 首頁
+    link: /
+  - label: 第一天行程
+    link: /itinerary.html
+  - label: 構圖
+    link: /composition.html
+  - label: 成員名單
+    link: /members.html
+  - label: 注意事項
+    link: /notes.html
+copyright: © 2027 PF46 5月15日 須彌團 · 保留所有權利
